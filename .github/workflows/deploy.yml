@@ -10,10 +10,10 @@ on:
 
 env:
   AWS_REGION: ap-southeast-2
-  ECR_REPOSITORY: mini
-  ECS_CLUSTER: mini-cluster
-  ECS_SERVICE: mini-service
-  ECS_CONTAINER: mini-container
+  ECR_REPOSITORY: myrepo
+  ECS_CLUSTER: myrepo-cluster
+  ECS_SERVICE: myrepo-service
+  ECS_CONTAINER: myrepo-container
 
 jobs:
   build-and-deploy:
